@@ -48,7 +48,7 @@
         "colors": "1.4.0",
         "commander": "4.0.1",
         "inquirer": "7.1.0",
-        "mongodb": "3.6.2",
+        "mongodb": "3.6.10",
         "rxjs": "^6.5.2"
     },
     "devDependencies": {
