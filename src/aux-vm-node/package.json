@@ -44,7 +44,7 @@
         "@casual-simulation/causal-trees": "^3.0.2",
         "@casual-simulation/crypto": "^3.0.0",
         "@casual-simulation/crypto-node": "^3.0.0",
-        "lodash": "4.17.21",
+        "lodash": "4.17.23",
         "rxjs": "^6.5.2",
         "uuid": "^8.3.2"
     }
