@@ -44,6 +44,6 @@
     "dependencies": {
         "@casual-simulation/causal-trees": "^3.0.2",
         "@types/mongodb": "^3.5.32",
-        "mongodb": "3.6.2"
+        "mongodb": "3.6.10"
     }
 }
