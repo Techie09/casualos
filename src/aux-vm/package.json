@@ -47,10 +47,10 @@
         "@casual-simulation/fast-json-stable-stringify": "^3.0.0",
         "@casual-simulation/timesync": "^3.0.2",
         "@casual-simulation/undom": "^3.0.2",
-        "esbuild": "^0.13.8",
+        "esbuild": "^0.28.0",
         "esbuild-wasm": "^0.8.43",
-        "lodash": "4.17.21",
-        "rollup": "^2.39.0",
+        "lodash": "4.18.1",
+        "rollup": "^4.60.1",
         "rxjs": "^6.5.2",
         "uuid": "^8.3.2"
     }
