@@ -49,8 +49,8 @@
         "@casual-simulation/crypto": "^3.0.0",
         "@casual-simulation/crypto-browser": "^3.0.0",
         "comlink": "^4.0.1",
-        "lodash": "4.17.21",
+        "lodash": "4.18.1",
         "rxjs": "^6.5.2",
-        "uuid": "^8.3.2"
+        "uuid": "^14.0.0"
     }
 }
