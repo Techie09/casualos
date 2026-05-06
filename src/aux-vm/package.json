@@ -49,7 +49,7 @@
         "@casual-simulation/undom": "^3.0.2",
         "esbuild": "^0.13.8",
         "esbuild-wasm": "^0.8.43",
-        "lodash": "4.17.21",
+        "lodash": "4.18.1",
         "rollup": "^2.39.0",
         "rxjs": "^6.5.2",
         "uuid": "^8.3.2"
