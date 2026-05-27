@@ -46,6 +46,6 @@
         "@casual-simulation/crypto-node": "^3.0.0",
         "lodash": "4.17.21",
         "rxjs": "^6.5.2",
-        "uuid": "^8.3.2"
+        "uuid": "^14.0.0"
     }
 }
